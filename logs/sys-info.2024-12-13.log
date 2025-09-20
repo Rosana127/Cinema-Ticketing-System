@@ -1,0 +1,159 @@
+15:13:00.421 [restartedMain] INFO  c.q.c.BackendApplication - [logStarting,55] - Starting BackendApplication using Java 17.0.8 on MarianLenonvo with PID 18532 (D:\大二\java入门\大作业\023-电影院购票系统\023-电影院购票系统\源码\cinema-backend\target\classes started by liuj8 in D:\大二\java入门\大作业\023-电影院购票系统\023-电影院购票系统\源码)
+15:13:00.420 [background-preinit] INFO  o.h.v.i.util.Version - [<clinit>,21] - HV000001: Hibernate Validator 6.1.6.Final
+15:13:00.428 [restartedMain] INFO  c.q.c.BackendApplication - [logStartupProfileInfo,660] - No active profile set, falling back to default profiles: default
+15:13:01.709 [restartedMain] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - [dataSource,56] - Init DruidDataSource
+15:13:02.286 [restartedMain] INFO  c.a.d.p.DruidDataSource - [init,985] - {dataSource-1} inited
+15:13:02.854 [restartedMain] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Initializing ProtocolHandler ["http-nio-9231"]
+15:13:02.854 [restartedMain] INFO  o.a.c.c.StandardService - [log,173] - Starting service [Tomcat]
+15:13:02.855 [restartedMain] INFO  o.a.c.c.StandardEngine - [log,173] - Starting Servlet engine: [Apache Tomcat/9.0.39]
+15:13:02.955 [restartedMain] INFO  o.a.c.c.C.[.[.[/] - [log,173] - Initializing Spring embedded WebApplicationContext
+15:13:03.692 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1220] - Using default implementation for ThreadExecutor
+15:13:03.710 [restartedMain] INFO  o.q.c.SchedulerSignalerImpl - [<init>,61] - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+15:13:03.710 [restartedMain] INFO  o.q.c.QuartzScheduler - [<init>,229] - Quartz Scheduler v.2.3.2 created.
+15:13:03.711 [restartedMain] INFO  o.q.s.RAMJobStore - [initialize,155] - RAMJobStore initialized.
+15:13:03.712 [restartedMain] INFO  o.q.c.QuartzScheduler - [initialize,294] - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+15:13:03.712 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1374] - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+15:13:03.713 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1378] - Quartz scheduler version: 2.3.2
+15:13:03.713 [restartedMain] INFO  o.q.c.QuartzScheduler - [setJobFactory,2293] - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@1b80c328
+15:13:03.818 [restartedMain] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Starting ProtocolHandler ["http-nio-9231"]
+15:13:03.845 [restartedMain] INFO  o.q.c.QuartzScheduler - [start,547] - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+15:13:03.877 [restartedMain] INFO  c.q.c.BackendApplication - [logStarted,61] - Started BackendApplication in 3.957 seconds (JVM running for 4.828)
+15:13:03.880 [restartedMain] INFO  c.q.c.BackendApplication - [main,30] - =====================项目后端启动成功============================
+15:13:42.443 [SpringContextShutdownHook] INFO  o.q.c.QuartzScheduler - [standby,585] - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+15:13:42.520 [SpringContextShutdownHook] INFO  o.q.c.QuartzScheduler - [shutdown,666] - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+15:13:42.521 [SpringContextShutdownHook] INFO  o.q.c.QuartzScheduler - [standby,585] - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+15:13:42.521 [SpringContextShutdownHook] INFO  o.q.c.QuartzScheduler - [shutdown,740] - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+15:13:42.524 [SpringContextShutdownHook] INFO  c.a.d.p.DruidDataSource - [close,2032] - {dataSource-1} closing ...
+15:13:42.533 [SpringContextShutdownHook] INFO  c.a.d.p.DruidDataSource - [close,2104] - {dataSource-1} closed
+15:13:46.031 [background-preinit] INFO  o.h.v.i.util.Version - [<clinit>,21] - HV000001: Hibernate Validator 6.1.6.Final
+15:13:46.042 [restartedMain] INFO  c.q.c.BackendApplication - [logStarting,55] - Starting BackendApplication using Java 17.0.8 on MarianLenonvo with PID 8200 (D:\大二\java入门\大作业\023-电影院购票系统\023-电影院购票系统\源码\cinema-backend\target\classes started by liuj8 in D:\大二\java入门\大作业\023-电影院购票系统\023-电影院购票系统\源码)
+15:13:46.044 [restartedMain] INFO  c.q.c.BackendApplication - [logStartupProfileInfo,660] - No active profile set, falling back to default profiles: default
+15:13:47.166 [restartedMain] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - [dataSource,56] - Init DruidDataSource
+15:13:47.609 [restartedMain] INFO  c.a.d.p.DruidDataSource - [init,985] - {dataSource-1} inited
+15:13:48.130 [restartedMain] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Initializing ProtocolHandler ["http-nio-9231"]
+15:13:48.130 [restartedMain] INFO  o.a.c.c.StandardService - [log,173] - Starting service [Tomcat]
+15:13:48.131 [restartedMain] INFO  o.a.c.c.StandardEngine - [log,173] - Starting Servlet engine: [Apache Tomcat/9.0.39]
+15:13:48.232 [restartedMain] INFO  o.a.c.c.C.[.[.[/] - [log,173] - Initializing Spring embedded WebApplicationContext
+15:13:49.007 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1220] - Using default implementation for ThreadExecutor
+15:13:49.018 [restartedMain] INFO  o.q.c.SchedulerSignalerImpl - [<init>,61] - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+15:13:49.018 [restartedMain] INFO  o.q.c.QuartzScheduler - [<init>,229] - Quartz Scheduler v.2.3.2 created.
+15:13:49.019 [restartedMain] INFO  o.q.s.RAMJobStore - [initialize,155] - RAMJobStore initialized.
+15:13:49.020 [restartedMain] INFO  o.q.c.QuartzScheduler - [initialize,294] - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+15:13:49.020 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1374] - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+15:13:49.021 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1378] - Quartz scheduler version: 2.3.2
+15:13:49.021 [restartedMain] INFO  o.q.c.QuartzScheduler - [setJobFactory,2293] - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@12ea0ee3
+15:13:49.104 [restartedMain] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Starting ProtocolHandler ["http-nio-9231"]
+15:13:49.154 [restartedMain] INFO  o.q.c.QuartzScheduler - [start,547] - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+15:13:49.164 [restartedMain] INFO  c.q.c.BackendApplication - [logStarted,61] - Started BackendApplication in 3.535 seconds (JVM running for 4.221)
+15:13:49.165 [restartedMain] INFO  c.q.c.BackendApplication - [main,30] - =====================项目后端启动成功============================
+15:14:55.410 [http-nio-9231-exec-1] INFO  o.a.c.c.C.[.[.[/] - [log,173] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+15:17:53.351 [http-nio-9231-exec-4] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+15:17:53.790 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+15:17:53.790 [http-nio-9231-exec-9] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+15:17:55.846 [http-nio-9231-exec-6] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+15:17:57.549 [http-nio-9231-exec-10] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+15:17:57.555 [http-nio-9231-exec-3] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+15:18:03.325 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+15:18:03.330 [http-nio-9231-exec-1] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+15:18:04.641 [http-nio-9231-exec-6] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+15:18:05.616 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+15:18:05.616 [http-nio-9231-exec-4] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+15:18:06.716 [http-nio-9231-exec-10] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+15:18:11.924 [http-nio-9231-exec-1] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+15:18:11.924 [http-nio-9231-exec-8] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+15:18:20.172 [http-nio-9231-exec-6] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+15:18:20.172 [http-nio-9231-exec-4] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+15:18:20.760 [http-nio-9231-exec-10] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+15:18:23.424 [http-nio-9231-exec-3] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+15:18:23.424 [http-nio-9231-exec-9] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+15:18:24.282 [http-nio-9231-exec-5] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+15:18:24.282 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+15:18:25.238 [http-nio-9231-exec-6] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+15:18:26.339 [http-nio-9231-exec-3] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+15:18:26.339 [http-nio-9231-exec-10] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+15:30:12.799 [Thread-5] INFO  o.q.c.QuartzScheduler - [standby,585] - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+15:30:12.874 [Thread-5] INFO  o.q.c.QuartzScheduler - [shutdown,666] - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+15:30:12.874 [Thread-5] INFO  o.q.c.QuartzScheduler - [standby,585] - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+15:30:12.874 [Thread-5] INFO  o.q.c.QuartzScheduler - [shutdown,740] - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+15:30:12.874 [Thread-5] INFO  c.a.d.p.DruidDataSource - [close,2032] - {dataSource-1} closing ...
+15:30:12.882 [Thread-5] INFO  c.a.d.p.DruidDataSource - [close,2104] - {dataSource-1} closed
+15:30:12.973 [restartedMain] INFO  c.q.c.BackendApplication - [logStarting,55] - Starting BackendApplication using Java 17.0.8 on MarianLenonvo with PID 8200 (D:\大二\java入门\大作业\023-电影院购票系统\023-电影院购票系统\源码\cinema-backend\target\classes started by liuj8 in D:\大二\java入门\大作业\023-电影院购票系统\023-电影院购票系统\源码)
+15:30:12.973 [restartedMain] INFO  c.q.c.BackendApplication - [logStartupProfileInfo,660] - No active profile set, falling back to default profiles: default
+15:30:13.226 [restartedMain] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - [dataSource,56] - Init DruidDataSource
+15:30:13.321 [restartedMain] INFO  c.a.d.p.DruidDataSource - [init,985] - {dataSource-2} inited
+15:30:13.458 [restartedMain] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Initializing ProtocolHandler ["http-nio-9231"]
+15:30:13.458 [restartedMain] INFO  o.a.c.c.StandardService - [log,173] - Starting service [Tomcat]
+15:30:13.458 [restartedMain] INFO  o.a.c.c.StandardEngine - [log,173] - Starting Servlet engine: [Apache Tomcat/9.0.39]
+15:30:13.500 [restartedMain] INFO  o.a.c.c.C.[.[.[/] - [log,173] - Initializing Spring embedded WebApplicationContext
+15:30:13.791 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1220] - Using default implementation for ThreadExecutor
+15:30:13.791 [restartedMain] INFO  o.q.c.SchedulerSignalerImpl - [<init>,61] - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+15:30:13.791 [restartedMain] INFO  o.q.c.QuartzScheduler - [<init>,229] - Quartz Scheduler v.2.3.2 created.
+15:30:13.791 [restartedMain] INFO  o.q.s.RAMJobStore - [initialize,155] - RAMJobStore initialized.
+15:30:13.791 [restartedMain] INFO  o.q.c.QuartzScheduler - [initialize,294] - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+15:30:13.791 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1374] - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+15:30:13.791 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1378] - Quartz scheduler version: 2.3.2
+15:30:13.791 [restartedMain] INFO  o.q.c.QuartzScheduler - [setJobFactory,2293] - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@654a42b4
+15:30:13.838 [restartedMain] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Starting ProtocolHandler ["http-nio-9231"]
+15:30:13.846 [restartedMain] INFO  o.q.c.QuartzScheduler - [start,547] - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+15:30:13.855 [restartedMain] INFO  c.q.c.BackendApplication - [logStarted,61] - Started BackendApplication in 0.914 seconds (JVM running for 988.913)
+15:30:13.857 [restartedMain] INFO  c.q.c.BackendApplication - [main,30] - =====================项目后端启动成功============================
+15:30:15.280 [Thread-8] INFO  o.q.c.QuartzScheduler - [standby,585] - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+15:30:15.354 [Thread-8] INFO  o.q.c.QuartzScheduler - [shutdown,666] - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+15:30:15.356 [Thread-8] INFO  o.q.c.QuartzScheduler - [standby,585] - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+15:30:15.356 [Thread-8] INFO  o.q.c.QuartzScheduler - [shutdown,740] - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+15:30:15.356 [Thread-8] INFO  c.a.d.p.DruidDataSource - [close,2032] - {dataSource-2} closing ...
+15:30:15.356 [Thread-8] INFO  c.a.d.p.DruidDataSource - [close,2104] - {dataSource-2} closed
+15:30:15.584 [restartedMain] INFO  c.q.c.BackendApplication - [logStarting,55] - Starting BackendApplication using Java 17.0.8 on MarianLenonvo with PID 8200 (D:\大二\java入门\大作业\023-电影院购票系统\023-电影院购票系统\源码\cinema-backend\target\classes started by liuj8 in D:\大二\java入门\大作业\023-电影院购票系统\023-电影院购票系统\源码)
+15:30:15.584 [restartedMain] INFO  c.q.c.BackendApplication - [logStartupProfileInfo,660] - No active profile set, falling back to default profiles: default
+15:30:16.265 [restartedMain] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - [dataSource,56] - Init DruidDataSource
+15:30:16.459 [restartedMain] INFO  c.a.d.p.DruidDataSource - [init,985] - {dataSource-3} inited
+15:30:16.946 [restartedMain] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Initializing ProtocolHandler ["http-nio-9231"]
+15:30:16.946 [restartedMain] INFO  o.a.c.c.StandardService - [log,173] - Starting service [Tomcat]
+15:30:16.946 [restartedMain] INFO  o.a.c.c.StandardEngine - [log,173] - Starting Servlet engine: [Apache Tomcat/9.0.39]
+15:30:17.110 [restartedMain] INFO  o.a.c.c.C.[.[.[/] - [log,173] - Initializing Spring embedded WebApplicationContext
+15:30:18.154 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1220] - Using default implementation for ThreadExecutor
+15:30:18.154 [restartedMain] INFO  o.q.c.SchedulerSignalerImpl - [<init>,61] - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+15:30:18.154 [restartedMain] INFO  o.q.c.QuartzScheduler - [<init>,229] - Quartz Scheduler v.2.3.2 created.
+15:30:18.154 [restartedMain] INFO  o.q.s.RAMJobStore - [initialize,155] - RAMJobStore initialized.
+15:30:18.154 [restartedMain] INFO  o.q.c.QuartzScheduler - [initialize,294] - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+15:30:18.154 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1374] - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+15:30:18.154 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1378] - Quartz scheduler version: 2.3.2
+15:30:18.154 [restartedMain] INFO  o.q.c.QuartzScheduler - [setJobFactory,2293] - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@649699bc
+15:30:18.286 [restartedMain] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Starting ProtocolHandler ["http-nio-9231"]
+15:30:18.302 [restartedMain] INFO  o.q.c.QuartzScheduler - [start,547] - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+15:30:18.319 [restartedMain] INFO  c.q.c.BackendApplication - [logStarted,61] - Started BackendApplication in 2.865 seconds (JVM running for 993.376)
+15:30:18.323 [restartedMain] INFO  c.q.c.BackendApplication - [main,28] - =====================项目后端启动成功============================
+15:56:36.753 [SpringContextShutdownHook] INFO  o.q.c.QuartzScheduler - [standby,585] - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+15:56:36.832 [SpringContextShutdownHook] INFO  o.q.c.QuartzScheduler - [shutdown,666] - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+15:56:36.832 [SpringContextShutdownHook] INFO  o.q.c.QuartzScheduler - [standby,585] - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+15:56:36.832 [SpringContextShutdownHook] INFO  o.q.c.QuartzScheduler - [shutdown,740] - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+15:56:36.832 [SpringContextShutdownHook] INFO  c.a.d.p.DruidDataSource - [close,2032] - {dataSource-3} closing ...
+15:56:36.832 [SpringContextShutdownHook] INFO  c.a.d.p.DruidDataSource - [close,2104] - {dataSource-3} closed

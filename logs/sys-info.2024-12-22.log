@@ -1,0 +1,342 @@
+15:56:36.483 [background-preinit] INFO  o.h.v.i.util.Version - [<clinit>,21] - HV000001: Hibernate Validator 6.1.6.Final
+15:56:36.492 [restartedMain] INFO  c.q.c.BackendApplication - [logStarting,55] - Starting BackendApplication using Java 17.0.8 on MarianLenonvo with PID 28568 (D:\大二\java入门\大作业\023-电影院购票系统\023-电影院购票系统\修改版\cinema-backend\target\classes started by liuj8 in D:\大二\java入门\大作业\023-电影院购票系统\023-电影院购票系统\修改版)
+15:56:36.492 [restartedMain] INFO  c.q.c.BackendApplication - [logStartupProfileInfo,660] - No active profile set, falling back to default profiles: default
+15:56:37.228 [restartedMain] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - [dataSource,56] - Init DruidDataSource
+15:56:37.583 [restartedMain] INFO  c.a.d.p.DruidDataSource - [init,985] - {dataSource-1} inited
+15:56:37.603 [Druid-ConnectionPool-Create-2037188810] INFO  c.a.d.p.DruidAbstractDataSource - [setFailContinuous,1799] - {dataSource-1} failContinuous is true
+15:57:47.882 [background-preinit] INFO  o.h.v.i.util.Version - [<clinit>,21] - HV000001: Hibernate Validator 6.1.6.Final
+15:57:47.891 [restartedMain] INFO  c.q.c.BackendApplication - [logStarting,55] - Starting BackendApplication using Java 17.0.8 on MarianLenonvo with PID 26252 (D:\大二\java入门\大作业\023-电影院购票系统\023-电影院购票系统\修改版\cinema-backend\target\classes started by liuj8 in D:\大二\java入门\大作业\023-电影院购票系统\023-电影院购票系统\修改版)
+15:57:47.891 [restartedMain] INFO  c.q.c.BackendApplication - [logStartupProfileInfo,660] - No active profile set, falling back to default profiles: default
+15:57:48.513 [restartedMain] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - [dataSource,56] - Init DruidDataSource
+15:57:48.740 [restartedMain] INFO  c.a.d.p.DruidDataSource - [init,985] - {dataSource-1} inited
+15:57:48.760 [Druid-ConnectionPool-Create-2081847939] INFO  c.a.d.p.DruidAbstractDataSource - [setFailContinuous,1799] - {dataSource-1} failContinuous is true
+15:59:06.675 [background-preinit] INFO  o.h.v.i.util.Version - [<clinit>,21] - HV000001: Hibernate Validator 6.1.6.Final
+15:59:06.691 [restartedMain] INFO  c.q.c.BackendApplication - [logStarting,55] - Starting BackendApplication using Java 17.0.8 on MarianLenonvo with PID 4076 (D:\大二\java入门\大作业\023-电影院购票系统\023-电影院购票系统\修改版\cinema-backend\target\classes started by liuj8 in D:\大二\java入门\大作业\023-电影院购票系统\023-电影院购票系统\修改版)
+15:59:06.692 [restartedMain] INFO  c.q.c.BackendApplication - [logStartupProfileInfo,660] - No active profile set, falling back to default profiles: default
+15:59:07.398 [restartedMain] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - [dataSource,56] - Init DruidDataSource
+15:59:07.712 [restartedMain] INFO  c.a.d.p.DruidDataSource - [init,985] - {dataSource-1} inited
+15:59:08.108 [restartedMain] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Initializing ProtocolHandler ["http-nio-9231"]
+15:59:08.108 [restartedMain] INFO  o.a.c.c.StandardService - [log,173] - Starting service [Tomcat]
+15:59:08.108 [restartedMain] INFO  o.a.c.c.StandardEngine - [log,173] - Starting Servlet engine: [Apache Tomcat/9.0.39]
+15:59:08.164 [restartedMain] INFO  o.a.c.c.C.[.[.[/] - [log,173] - Initializing Spring embedded WebApplicationContext
+15:59:08.669 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1220] - Using default implementation for ThreadExecutor
+15:59:08.677 [restartedMain] INFO  o.q.c.SchedulerSignalerImpl - [<init>,61] - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+15:59:08.678 [restartedMain] INFO  o.q.c.QuartzScheduler - [<init>,229] - Quartz Scheduler v.2.3.2 created.
+15:59:08.679 [restartedMain] INFO  o.q.s.RAMJobStore - [initialize,155] - RAMJobStore initialized.
+15:59:08.679 [restartedMain] INFO  o.q.c.QuartzScheduler - [initialize,294] - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+15:59:08.679 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1374] - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+15:59:08.679 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1378] - Quartz scheduler version: 2.3.2
+15:59:08.680 [restartedMain] INFO  o.q.c.QuartzScheduler - [setJobFactory,2293] - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@547485df
+15:59:08.743 [restartedMain] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Starting ProtocolHandler ["http-nio-9231"]
+15:59:08.763 [restartedMain] INFO  o.q.c.QuartzScheduler - [start,547] - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+15:59:08.772 [restartedMain] INFO  c.q.c.BackendApplication - [logStarted,61] - Started BackendApplication in 2.41 seconds (JVM running for 2.906)
+15:59:08.774 [restartedMain] INFO  c.q.c.BackendApplication - [main,28] - =====================项目后端启动成功============================
+15:59:47.398 [http-nio-9231-exec-2] INFO  o.a.c.c.C.[.[.[/] - [log,173] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+16:07:59.784 [SpringContextShutdownHook] INFO  o.q.c.QuartzScheduler - [standby,585] - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+16:07:59.874 [SpringContextShutdownHook] INFO  o.q.c.QuartzScheduler - [shutdown,666] - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+16:07:59.874 [SpringContextShutdownHook] INFO  o.q.c.QuartzScheduler - [standby,585] - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+16:07:59.874 [SpringContextShutdownHook] INFO  o.q.c.QuartzScheduler - [shutdown,740] - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+16:07:59.881 [SpringContextShutdownHook] INFO  c.a.d.p.DruidDataSource - [close,2032] - {dataSource-1} closing ...
+16:07:59.888 [SpringContextShutdownHook] INFO  c.a.d.p.DruidDataSource - [close,2104] - {dataSource-1} closed
+16:08:29.673 [background-preinit] INFO  o.h.v.i.util.Version - [<clinit>,21] - HV000001: Hibernate Validator 6.1.6.Final
+16:08:29.687 [restartedMain] INFO  c.q.c.BackendApplication - [logStarting,55] - Starting BackendApplication using Java 17.0.8 on MarianLenonvo with PID 9732 (D:\大二\java入门\大作业\023-电影院购票系统\023-电影院购票系统\修改版\cinema-backend\target\classes started by liuj8 in D:\大二\java入门\大作业\023-电影院购票系统\023-电影院购票系统\修改版)
+16:08:29.687 [restartedMain] INFO  c.q.c.BackendApplication - [logStartupProfileInfo,660] - No active profile set, falling back to default profiles: default
+16:08:30.357 [restartedMain] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - [dataSource,56] - Init DruidDataSource
+16:08:30.682 [restartedMain] INFO  c.a.d.p.DruidDataSource - [init,985] - {dataSource-1} inited
+16:08:31.048 [restartedMain] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Initializing ProtocolHandler ["http-nio-9231"]
+16:08:31.049 [restartedMain] INFO  o.a.c.c.StandardService - [log,173] - Starting service [Tomcat]
+16:08:31.049 [restartedMain] INFO  o.a.c.c.StandardEngine - [log,173] - Starting Servlet engine: [Apache Tomcat/9.0.39]
+16:08:31.099 [restartedMain] INFO  o.a.c.c.C.[.[.[/] - [log,173] - Initializing Spring embedded WebApplicationContext
+16:08:31.583 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1220] - Using default implementation for ThreadExecutor
+16:08:31.588 [restartedMain] INFO  o.q.c.SchedulerSignalerImpl - [<init>,61] - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+16:08:31.588 [restartedMain] INFO  o.q.c.QuartzScheduler - [<init>,229] - Quartz Scheduler v.2.3.2 created.
+16:08:31.589 [restartedMain] INFO  o.q.s.RAMJobStore - [initialize,155] - RAMJobStore initialized.
+16:08:31.589 [restartedMain] INFO  o.q.c.QuartzScheduler - [initialize,294] - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+16:08:31.589 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1374] - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+16:08:31.590 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1378] - Quartz scheduler version: 2.3.2
+16:08:31.590 [restartedMain] INFO  o.q.c.QuartzScheduler - [setJobFactory,2293] - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@a4031d8
+16:08:31.638 [restartedMain] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Starting ProtocolHandler ["http-nio-9231"]
+16:08:31.653 [restartedMain] INFO  o.q.c.QuartzScheduler - [start,547] - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+16:08:31.658 [restartedMain] INFO  c.q.c.BackendApplication - [logStarted,61] - Started BackendApplication in 2.237 seconds (JVM running for 2.711)
+16:08:31.660 [restartedMain] INFO  c.q.c.BackendApplication - [main,28] - =====================项目后端启动成功============================
+16:09:11.383 [http-nio-9231-exec-5] INFO  o.a.c.c.C.[.[.[/] - [log,173] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+16:10:13.271 [SpringContextShutdownHook] INFO  o.q.c.QuartzScheduler - [standby,585] - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+16:10:13.344 [SpringContextShutdownHook] INFO  o.q.c.QuartzScheduler - [shutdown,666] - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+16:10:13.345 [SpringContextShutdownHook] INFO  o.q.c.QuartzScheduler - [standby,585] - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+16:10:13.345 [SpringContextShutdownHook] INFO  o.q.c.QuartzScheduler - [shutdown,740] - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+16:10:13.352 [SpringContextShutdownHook] INFO  c.a.d.p.DruidDataSource - [close,2032] - {dataSource-1} closing ...
+16:10:13.372 [SpringContextShutdownHook] INFO  c.a.d.p.DruidDataSource - [close,2104] - {dataSource-1} closed
+16:10:29.061 [background-preinit] INFO  o.h.v.i.util.Version - [<clinit>,21] - HV000001: Hibernate Validator 6.1.6.Final
+16:10:29.073 [restartedMain] INFO  c.q.c.BackendApplication - [logStarting,55] - Starting BackendApplication using Java 17.0.8 on MarianLenonvo with PID 28224 (D:\大二\java入门\大作业\023-电影院购票系统\023-电影院购票系统\修改版\cinema-backend\target\classes started by liuj8 in D:\大二\java入门\大作业\023-电影院购票系统\023-电影院购票系统\修改版)
+16:10:29.073 [restartedMain] INFO  c.q.c.BackendApplication - [logStartupProfileInfo,660] - No active profile set, falling back to default profiles: default
+16:10:29.749 [restartedMain] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - [dataSource,56] - Init DruidDataSource
+16:10:30.024 [restartedMain] INFO  c.a.d.p.DruidDataSource - [init,985] - {dataSource-1} inited
+16:10:30.330 [restartedMain] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Initializing ProtocolHandler ["http-nio-9231"]
+16:10:30.331 [restartedMain] INFO  o.a.c.c.StandardService - [log,173] - Starting service [Tomcat]
+16:10:30.332 [restartedMain] INFO  o.a.c.c.StandardEngine - [log,173] - Starting Servlet engine: [Apache Tomcat/9.0.39]
+16:10:30.378 [restartedMain] INFO  o.a.c.c.C.[.[.[/] - [log,173] - Initializing Spring embedded WebApplicationContext
+16:10:30.884 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1220] - Using default implementation for ThreadExecutor
+16:10:30.890 [restartedMain] INFO  o.q.c.SchedulerSignalerImpl - [<init>,61] - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+16:10:30.890 [restartedMain] INFO  o.q.c.QuartzScheduler - [<init>,229] - Quartz Scheduler v.2.3.2 created.
+16:10:30.891 [restartedMain] INFO  o.q.s.RAMJobStore - [initialize,155] - RAMJobStore initialized.
+16:10:30.892 [restartedMain] INFO  o.q.c.QuartzScheduler - [initialize,294] - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+16:10:30.892 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1374] - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+16:10:30.892 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1378] - Quartz scheduler version: 2.3.2
+16:10:30.892 [restartedMain] INFO  o.q.c.QuartzScheduler - [setJobFactory,2293] - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@3b431737
+16:10:30.952 [restartedMain] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Starting ProtocolHandler ["http-nio-9231"]
+16:10:30.970 [restartedMain] INFO  o.q.c.QuartzScheduler - [start,547] - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+16:10:30.976 [restartedMain] INFO  c.q.c.BackendApplication - [logStarted,61] - Started BackendApplication in 2.168 seconds (JVM running for 2.696)
+16:10:30.978 [restartedMain] INFO  c.q.c.BackendApplication - [main,28] - =====================项目后端启动成功============================
+16:10:58.978 [http-nio-9231-exec-4] INFO  o.a.c.c.C.[.[.[/] - [log,173] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+16:19:08.253 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+16:19:08.303 [http-nio-9231-exec-8] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+16:19:10.032 [http-nio-9231-exec-4] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+16:19:11.353 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+16:19:13.066 [http-nio-9231-exec-10] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:42:47.673 [SpringContextShutdownHook] INFO  o.q.c.QuartzScheduler - [standby,585] - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+17:42:47.742 [SpringContextShutdownHook] INFO  o.q.c.QuartzScheduler - [shutdown,666] - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+17:42:47.742 [SpringContextShutdownHook] INFO  o.q.c.QuartzScheduler - [standby,585] - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+17:42:47.742 [SpringContextShutdownHook] INFO  o.q.c.QuartzScheduler - [shutdown,740] - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+17:42:47.749 [SpringContextShutdownHook] INFO  c.a.d.p.DruidDataSource - [close,2032] - {dataSource-1} closing ...
+17:42:47.750 [SpringContextShutdownHook] INFO  c.a.d.p.DruidDataSource - [close,2104] - {dataSource-1} closed
+17:43:23.429 [background-preinit] INFO  o.h.v.i.util.Version - [<clinit>,21] - HV000001: Hibernate Validator 6.1.6.Final
+17:43:23.430 [restartedMain] INFO  c.q.c.BackendApplication - [logStarting,55] - Starting BackendApplication using Java 17.0.8 on MarianLenonvo with PID 4784 (D:\大二\java入门\大作业\023-电影院购票系统\023-电影院购票系统\修改版\cinema-backend\target\classes started by liuj8 in D:\大二\java入门\大作业\023-电影院购票系统\023-电影院购票系统\修改版)
+17:43:23.430 [restartedMain] INFO  c.q.c.BackendApplication - [logStartupProfileInfo,660] - No active profile set, falling back to default profiles: default
+17:43:24.091 [restartedMain] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - [dataSource,56] - Init DruidDataSource
+17:43:24.444 [restartedMain] INFO  c.a.d.p.DruidDataSource - [init,985] - {dataSource-1} inited
+17:43:24.795 [restartedMain] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Initializing ProtocolHandler ["http-nio-9231"]
+17:43:24.796 [restartedMain] INFO  o.a.c.c.StandardService - [log,173] - Starting service [Tomcat]
+17:43:24.796 [restartedMain] INFO  o.a.c.c.StandardEngine - [log,173] - Starting Servlet engine: [Apache Tomcat/9.0.39]
+17:43:24.847 [restartedMain] INFO  o.a.c.c.C.[.[.[/] - [log,173] - Initializing Spring embedded WebApplicationContext
+17:43:25.355 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1220] - Using default implementation for ThreadExecutor
+17:43:25.363 [restartedMain] INFO  o.q.c.SchedulerSignalerImpl - [<init>,61] - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+17:43:25.363 [restartedMain] INFO  o.q.c.QuartzScheduler - [<init>,229] - Quartz Scheduler v.2.3.2 created.
+17:43:25.363 [restartedMain] INFO  o.q.s.RAMJobStore - [initialize,155] - RAMJobStore initialized.
+17:43:25.364 [restartedMain] INFO  o.q.c.QuartzScheduler - [initialize,294] - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+17:43:25.364 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1374] - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+17:43:25.364 [restartedMain] INFO  o.q.i.StdSchedulerFactory - [instantiate,1378] - Quartz scheduler version: 2.3.2
+17:43:25.364 [restartedMain] INFO  o.q.c.QuartzScheduler - [setJobFactory,2293] - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@5c05db31
+17:43:25.417 [restartedMain] INFO  o.a.c.h.Http11NioProtocol - [log,173] - Starting ProtocolHandler ["http-nio-9231"]
+17:43:25.435 [restartedMain] INFO  o.q.c.QuartzScheduler - [start,547] - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+17:43:25.442 [restartedMain] INFO  c.q.c.BackendApplication - [logStarted,61] - Started BackendApplication in 2.288 seconds (JVM running for 2.779)
+17:43:25.443 [restartedMain] INFO  c.q.c.BackendApplication - [main,28] - =====================项目后端启动成功============================
+17:43:26.338 [http-nio-9231-exec-2] INFO  o.a.c.c.C.[.[.[/] - [log,173] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+17:44:23.550 [http-nio-9231-exec-1] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:28.053 [http-nio-9231-exec-10] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:30.476 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:31.305 [http-nio-9231-exec-1] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:31.986 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:32.534 [http-nio-9231-exec-3] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:33.219 [http-nio-9231-exec-8] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:33.801 [http-nio-9231-exec-4] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:37.545 [http-nio-9231-exec-10] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:37.951 [http-nio-9231-exec-9] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:38.648 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:39.101 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:39.570 [http-nio-9231-exec-3] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:40.027 [http-nio-9231-exec-8] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:40.463 [http-nio-9231-exec-5] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:40.904 [http-nio-9231-exec-4] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:41.360 [http-nio-9231-exec-6] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:41.782 [http-nio-9231-exec-10] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:42.302 [http-nio-9231-exec-9] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:42.749 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:43.199 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:43.663 [http-nio-9231-exec-3] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:44.144 [http-nio-9231-exec-8] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:44.558 [http-nio-9231-exec-4] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:44.999 [http-nio-9231-exec-6] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:45.375 [http-nio-9231-exec-10] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:45.860 [http-nio-9231-exec-9] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:46.274 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:46.735 [http-nio-9231-exec-1] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:47.129 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:47.561 [http-nio-9231-exec-3] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:47.881 [http-nio-9231-exec-8] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:44:49.154 [http-nio-9231-exec-4] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:46:39.263 [http-nio-9231-exec-4] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:49:30.489 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:49:41.708 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:52:59.090 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:57:10.344 [http-nio-9231-exec-10] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:57:39.752 [http-nio-9231-exec-6] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:57:41.758 [http-nio-9231-exec-1] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:58:06.133 [http-nio-9231-exec-9] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:58:38.926 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+17:58:57.749 [http-nio-9231-exec-3] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+18:01:30.143 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+18:06:22.439 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+18:06:23.533 [http-nio-9231-exec-9] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+18:06:23.667 [http-nio-9231-exec-6] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+18:06:27.284 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+18:06:27.301 [http-nio-9231-exec-4] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+18:06:57.395 [http-nio-9231-exec-10] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+18:07:13.643 [http-nio-9231-exec-6] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+18:09:48.720 [http-nio-9231-exec-4] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+18:22:02.566 [http-nio-9231-exec-1] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+18:24:04.396 [http-nio-9231-exec-6] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+18:30:11.532 [http-nio-9231-exec-1] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+18:48:32.860 [http-nio-9231-exec-1] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:05:53.297 [http-nio-9231-exec-8] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:07:40.714 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:07:42.236 [http-nio-9231-exec-8] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:07:43.257 [http-nio-9231-exec-11] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:07:46.799 [http-nio-9231-exec-9] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:07:47.655 [http-nio-9231-exec-5] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:07:48.720 [http-nio-9231-exec-12] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:08:15.625 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:08:16.888 [http-nio-9231-exec-8] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:08:19.611 [http-nio-9231-exec-11] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:08:20.599 [http-nio-9231-exec-9] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:08:21.727 [http-nio-9231-exec-5] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:08:22.298 [http-nio-9231-exec-12] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:08:24.876 [http-nio-9231-exec-10] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:08:25.656 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:08:26.046 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:08:27.885 [http-nio-9231-exec-11] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:08:28.515 [http-nio-9231-exec-3] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:08:28.894 [http-nio-9231-exec-5] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:08:55.298 [http-nio-9231-exec-12] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:08:56.421 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:08:57.449 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:08:58.303 [http-nio-9231-exec-8] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:08:59.436 [http-nio-9231-exec-11] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:09:00.267 [http-nio-9231-exec-9] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:09:00.607 [http-nio-9231-exec-5] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:09:38.385 [http-nio-9231-exec-12] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:09:39.261 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:09:39.687 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:10:02.686 [http-nio-9231-exec-3] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:10:06.333 [http-nio-9231-exec-6] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:10:06.768 [http-nio-9231-exec-10] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:10:12.446 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:10:12.968 [http-nio-9231-exec-11] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:10:30.998 [http-nio-9231-exec-3] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:10:33.255 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:10:33.998 [http-nio-9231-exec-9] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:10:34.564 [http-nio-9231-exec-3] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:10:34.986 [http-nio-9231-exec-5] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:10:35.703 [http-nio-9231-exec-8] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:10:36.001 [http-nio-9231-exec-10] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:10:37.570 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:12:53.645 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:12:54.140 [http-nio-9231-exec-9] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:12:55.794 [http-nio-9231-exec-5] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:12:56.173 [http-nio-9231-exec-6] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:12:59.634 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:13:00.447 [http-nio-9231-exec-11] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:13:03.167 [http-nio-9231-exec-10] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:13:03.747 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:13:04.770 [http-nio-9231-exec-9] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:13:05.389 [http-nio-9231-exec-5] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:13:06.248 [http-nio-9231-exec-6] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:13:06.912 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:13:08.253 [http-nio-9231-exec-12] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:13:09.148 [http-nio-9231-exec-11] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:13:11.463 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:13:11.994 [http-nio-9231-exec-9] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:13:15.106 [http-nio-9231-exec-5] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:13:16.044 [http-nio-9231-exec-6] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:13:18.414 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:13:18.761 [http-nio-9231-exec-11] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:13:19.201 [http-nio-9231-exec-10] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:13:21.927 [http-nio-9231-exec-11] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:13:22.876 [http-nio-9231-exec-10] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:13:23.270 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:13:23.764 [http-nio-9231-exec-5] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:13:33.912 [http-nio-9231-exec-6] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:14:25.078 [http-nio-9231-exec-10] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:14:25.678 [http-nio-9231-exec-9] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:15:36.960 [http-nio-9231-exec-6] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:15:37.522 [http-nio-9231-exec-12] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:15:38.966 [http-nio-9231-exec-8] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:15:39.540 [http-nio-9231-exec-11] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:15:44.327 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:15:47.503 [http-nio-9231-exec-11] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:15:49.513 [http-nio-9231-exec-3] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:15:53.291 [http-nio-9231-exec-10] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:15:54.706 [http-nio-9231-exec-5] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:15:55.241 [http-nio-9231-exec-6] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:20:16.677 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:20:25.855 [http-nio-9231-exec-12] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:20:26.223 [http-nio-9231-exec-9] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:20:26.788 [http-nio-9231-exec-5] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:20:28.652 [http-nio-9231-exec-6] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:22:12.283 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:22:12.728 [http-nio-9231-exec-12] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:22:14.619 [http-nio-9231-exec-10] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:22:15.226 [http-nio-9231-exec-9] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:22:15.684 [http-nio-9231-exec-5] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:22:16.298 [http-nio-9231-exec-6] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:22:16.847 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:22:17.564 [http-nio-9231-exec-8] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:22:18.099 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:22:18.413 [http-nio-9231-exec-12] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:22:18.943 [http-nio-9231-exec-10] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:22:27.579 [http-nio-9231-exec-5] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:22:28.378 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:22:41.836 [http-nio-9231-exec-11] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:23:14.813 [http-nio-9231-exec-3] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:23:15.383 [http-nio-9231-exec-10] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:23:16.004 [http-nio-9231-exec-9] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:23:16.516 [http-nio-9231-exec-5] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:23:21.712 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:23:22.040 [http-nio-9231-exec-11] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:23:22.568 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:23:23.656 [http-nio-9231-exec-3] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:23:24.970 [http-nio-9231-exec-12] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:23:32.267 [http-nio-9231-exec-9] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:23:32.766 [http-nio-9231-exec-6] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:23:33.436 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:23:33.882 [http-nio-9231-exec-8] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:23:34.255 [http-nio-9231-exec-11] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:23:35.815 [http-nio-9231-exec-7] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:23:36.307 [http-nio-9231-exec-3] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:37:47.642 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:37:48.944 [http-nio-9231-exec-5] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:51:51.805 [http-nio-9231-exec-9] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:51:55.178 [http-nio-9231-exec-11] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:54:38.371 [http-nio-9231-exec-8] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+19:54:48.314 [http-nio-9231-exec-6] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+20:00:01.524 [http-nio-9231-exec-5] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+20:00:02.781 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+20:00:03.791 [http-nio-9231-exec-12] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+20:00:05.769 [http-nio-9231-exec-9] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+21:40:18.407 [http-nio-9231-exec-13] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+21:40:22.742 [http-nio-9231-exec-9] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+21:40:23.584 [http-nio-9231-exec-8] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+21:40:24.495 [http-nio-9231-exec-2] INFO  c.q.c.c.u.JwtUtil - [verify,42] - 登录验证成功!
+21:41:58.579 [SpringContextShutdownHook] INFO  o.q.c.QuartzScheduler - [standby,585] - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+21:41:58.788 [SpringContextShutdownHook] INFO  o.q.c.QuartzScheduler - [shutdown,666] - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+21:41:58.788 [SpringContextShutdownHook] INFO  o.q.c.QuartzScheduler - [standby,585] - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+21:41:58.788 [SpringContextShutdownHook] INFO  o.q.c.QuartzScheduler - [shutdown,740] - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+21:41:58.788 [SpringContextShutdownHook] INFO  c.a.d.p.DruidDataSource - [close,2032] - {dataSource-1} closing ...
+21:41:58.803 [SpringContextShutdownHook] INFO  c.a.d.p.DruidDataSource - [close,2104] - {dataSource-1} closed
